@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import PageHeader    from '@/components/PageHeader'
 import TrackCards    from '@/components/strategy/TrackCards'
-import FitSection    from '@/components/strategy/FitSection'
+import WhereWeInvest from '@/components/strategy/WhereWeInvest'
 import PrincipleBand from '@/components/strategy/PrincipleBand'
 
 export const metadata: Metadata = {
@@ -18,7 +18,7 @@ export default function StrategyPage() {
         subheadline="A deliberate, two-track approach, each driven by a different kind of conviction, designed to generate returns over a long time horizon."
       />
       <TrackCards />
-      <FitSection />
+      <WhereWeInvest />
       <PrincipleBand />
     </>
   )

@@ -8,7 +8,7 @@ import LogoMark from './LogoMark'
 const NAV_LINKS = [
   { href: '/about',     label: 'About'     },
   { href: '/strategy',  label: 'Strategy'  },
-  { href: '/portfolio', label: 'Portfolio' },
+  { href: '/#portfolio', label: 'Portfolio' },
   { href: '/news',      label: 'News'      },
   { href: '/contact',   label: 'Contact'   },
 ]

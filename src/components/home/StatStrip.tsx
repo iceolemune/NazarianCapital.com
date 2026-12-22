@@ -2,7 +2,7 @@ const STATS = [
   { value: '$1B+',   label: 'Revenue Scaled'          },
   { value: '60+',    label: 'Countries'                },
   { value: '10,000+',label: 'Retail Locations'         },
-  { value: '2',      label: 'Successful Exits'         },
+  { value: '3',      label: 'Successful Exits'         },
 ]
 
 export default function StatStrip() {

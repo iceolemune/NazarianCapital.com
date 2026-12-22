@@ -76,4 +76,8 @@
   .anim-fade-up-d2 { animation: fadeUp 0.65s ease-out 0.24s  both; }
   .anim-fade-up-d3 { animation: fadeUp 0.65s ease-out 0.36s  both; }
   .anim-fade-up-d4 { animation: fadeUp 0.65s ease-out 0.48s  both; }
+
+  /* Portfolio carousel: closed-hand cursor while dragging */
+  .portfolio-viewport.is-dragging,
+  .portfolio-viewport.is-dragging * { cursor: grabbing !important; }
 }

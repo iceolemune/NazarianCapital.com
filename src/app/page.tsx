@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Hero from '@/components/home/Hero'
 import StatStrip from '@/components/home/StatStrip'
+import PortfolioCarousel from '@/components/home/PortfolioCarousel'
 import ProofPoints from '@/components/home/ProofPoints'
 import FeaturedIn from '@/components/home/FeaturedIn'
 import MediaTeaser from '@/components/home/MediaTeaser'
@@ -18,6 +19,7 @@ export default function HomePage() {
     <>
       <Hero />
       <StatStrip />
+      <PortfolioCarousel />
       <ProofPoints />
       <FeaturedIn />
       <PhilosophyBand />
