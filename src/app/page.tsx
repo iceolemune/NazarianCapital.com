@@ -7,6 +7,7 @@ import FeaturedIn from '@/components/home/FeaturedIn'
 import MediaTeaser from '@/components/home/MediaTeaser'
 import NewsTeaser from '@/components/home/NewsTeaser'
 import PhilosophyBand from '@/components/home/PhilosophyBand'
+import { SHOW_PORTFOLIO_NEWS } from '@/config/features'
 
 export const metadata: Metadata = {
   title: 'Nazarian Capital — Private Family Office',
@@ -24,7 +25,7 @@ export default function HomePage() {
       <FeaturedIn />
       <PhilosophyBand />
       <MediaTeaser />
-      <NewsTeaser />
+      {SHOW_PORTFOLIO_NEWS && <NewsTeaser />}
     </>
   )
 }

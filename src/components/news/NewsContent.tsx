@@ -1,5 +1,6 @@
 import NewsEntry from '@/components/news/NewsEntry'
 import MediaEntry from '@/components/news/MediaEntry'
+import { SHOW_PORTFOLIO_NEWS } from '@/config/features'
 
 const NEWS_ENTRIES = [
   {
@@ -143,14 +144,16 @@ export default function NewsContent() {
       </section>
 
       {/* Portfolio news */}
-      <section className="bg-cream">
-        <div className="section-wrap py-14">
-          <span className="gold-rule block mb-2" />
-          {NEWS_ENTRIES.map((e) => (
-            <NewsEntry key={e.company + e.date} {...e} />
-          ))}
-        </div>
-      </section>
+      {SHOW_PORTFOLIO_NEWS && (
+        <section className="bg-cream">
+          <div className="section-wrap py-14">
+            <span className="gold-rule block mb-2" />
+            {NEWS_ENTRIES.map((e) => (
+              <NewsEntry key={e.company + e.date} {...e} />
+            ))}
+          </div>
+        </section>
+      )}
     </>
   )
 }
