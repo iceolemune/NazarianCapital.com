@@ -4,7 +4,7 @@ import NewsContent from '@/components/news/NewsContent'
 
 export const metadata: Metadata = {
   title: 'News — Nazarian Capital',
-  description: 'Portfolio updates and media coverage from Nazarian Capital.',
+  description: 'Interviews, podcasts, and press featuring Benjamin Nazarian, founder of Nazarian Capital.',
 }
 
 export default function NewsPage() {
@@ -13,7 +13,7 @@ export default function NewsPage() {
       <PageHeader
         eyebrow="News"
         headline="In the News"
-        subheadline="A running record of milestones, announcements, and developments across the Nazarian Capital portfolio."
+        subheadline="Interviews, podcasts, and press featuring Benjamin Nazarian."
       />
       <NewsContent />
     </>
